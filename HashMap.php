@@ -15,7 +15,7 @@ class HashMap implements MapInterface {
         return $this->container[$key] ?? null;
     }
 
-    public function remove($key) {
+    public function removeKey($key): void {
         unset($this->container[$key]);
     }
 
@@ -25,5 +25,8 @@ class HashMap implements MapInterface {
 
     public function size(): int {
         return count($this->container);
+    }
+    public function keys(): array {
+        return array_keys($this->container);
     }
 }
